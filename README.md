@@ -6,13 +6,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=asifraza0&label=Profile%20views&color=0e75b6&style=flat" alt="asifraza0" /> </p>
 
-- 🔭 I’m currently working on **Asp .Net Web Forms , Web Api and Core(MVC)**
+- 🔭 I’m currently working on **Asp .Net Core, Web Api and Core , Angular**
 
-- 🌱 I’m currently learning **Frameworks**
+- 🌱 I’m currently learning **Frameworks**React ,React Native, Angular
 
 - 👯 I’m looking to collaborate on **E-Commerce website**
 
-- 🤝 I’m looking for help with **Minor project**
+- 🤝 I’m looking for help with **Major project**
 
 - 👨‍💻 All of my projects are available at [https://asifraza0.github.io/pPortfolio/](https://asifraza0.github.io/pPortfolio/)
 
