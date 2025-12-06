@@ -14,9 +14,9 @@
 
 - 🤝 I’m looking for help with **Major project**
 
-- 👨‍💻 All of my projects are available at [https://asifraza0.github.io/pPortfolio/](https://asifraza0.github.io/pPortfolio/)
+- 👨‍💻 All of my projects are available at [https://asifraza0.github.io/pPortfolio/](https://asifrazame.netlify.app/)
 
-- 📫 How to reach me **asifraja60715@gmail.com**
+- 📫 How to reach me **02asif.raza@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
