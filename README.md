@@ -1,32 +1,41 @@
-![MasterHead](https://media.licdn.com/dms/image/C5612AQErLJQyuT4h2Q/article-inline_image-shrink_1500_2232/0/1624597705774?e=1700092800&v=beta&t=0C2BMP_sLC6y_Vh3PubJ2wm2nHppCvoj7fz1aGqzttU)
-<h1 align="center">Hi 👋, I'm Asif Raza</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://www.vkreate.in/storage/services_image/2019-10-02-17-55-54-5d94e4aa809b3-web-development.gif" alt=""/>
+# Hi, I'm Asif Raza 👋
 
+**Full-stack .NET Developer | Independent SaaS Builder**
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=asifraza0&label=Profile%20views&color=0e75b6&style=flat" alt="asifraza0" /> </p>
+I build practical business applications, reliable REST APIs, and AI-assisted workflows. I'm a Computer Science engineering graduate with 2+ years of professional software development experience, based in Surat, India.
 
-- 🔭 I’m currently working on **Asp .Net Core, Web Api and Core , Angular**
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_my_work-0F766E?style=for-the-badge)](https://asif-raza-portfolio.vocalsloth4096.chatgpt.site/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asif-raza-190477220/)
 
-- 🌱 I’m currently learning **Frameworks**React ,React Native, Angular
+## Featured products
 
-- 👯 I’m looking to collaborate on **E-Commerce website**
+| Product | What it solves | Live demo |
+| --- | --- | --- |
+| **Pairledger** | Invoice and payment reconciliation, document analytics and shared business workspaces | [Explore Pairledger](https://pairledger-app-8a62.web.app/) |
+| **PayFollow** | Track receivables, manage customer payments and prepare WhatsApp reminders | [Explore PayFollow](https://payfollow-20bbd.web.app/) |
+| **LaunchShelf** | Discover and showcase independent SaaS products | [Explore LaunchShelf](https://launchshelf-asif.web.app/) |
 
-- 🤝 I’m looking for help with **Major project**
+## Technical toolkit
 
-- 👨‍💻 All of my projects are available at [https://asifraza0.github.io/pPortfolio/](https://asifrazame.netlify.app/)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=flat-square) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-- 📫 How to reach me **02asif.raza@gmail.com**
+| Area | Tools and experience |
+| --- | --- |
+| Backend | C#, ASP.NET Core Web API, ASP.NET Web Forms, Entity Framework, REST APIs |
+| Frontend | Angular, React, TypeScript, HTML, CSS, Bootstrap |
+| Data | SQL Server, PostgreSQL, query optimization, database design |
+| Cloud | Firebase, Supabase, Azure, Cloudflare Workers, Git & GitHub |
+| Mobile & AI | React Native, Expo, Python, document analytics, LLM integrations |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## Professional focus
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+- Building maintainable ERP and business software, with secure authentication and role-based workflows.
+- Developing and optimizing APIs, databases and responsive user interfaces.
+- Exploring AI automation and application security to solve real-world problems.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=asifraza0&show_icons=true&locale=en&layout=compact" alt="asifraza0" /></p>
+## Let's connect
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=asifraza0&show_icons=true&locale=en" alt="asifraza0" /></p>
+Visit my [interactive portfolio](https://asif-raza-portfolio.vocalsloth4096.chatgpt.site/) for more about my projects, experience and skills, or connect with me on [LinkedIn](https://www.linkedin.com/in/asif-raza-190477220/).
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=asifraza0&" alt="asifraza0" /></p>
+---
+
+*Building software that makes everyday work simpler.*
